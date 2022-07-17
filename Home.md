@@ -38,3 +38,7 @@ Trying to learn new technologies especially Azure.
     - Notified of new registration
     - Update registration details if payment made
     - Send enrollment information to guardian/parent registering
+
+## Overview
+* [[/images/tech_overview.png|Technical Overview]]
+* [[/images/registration_flow.png|Registration Flow]]
