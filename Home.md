@@ -40,5 +40,7 @@ Trying to learn new technologies especially Azure.
     - Send enrollment information to guardian/parent registering
 
 ## Overview
+### Technical Overview
 * [[/images/tech_overview.png|Technical Overview]]
+### Registration Flow
 * [[/images/registration_flow.png|Registration Flow]]
